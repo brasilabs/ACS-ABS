@@ -1,0 +1,16 @@
+{
+    "routers": [
+        {
+            "id": "router1",
+            "name": "Main Router",
+            "ip": "192.168.8.1",
+            "port": 8700,
+            "username": "mundialnet",
+            "password": "mundialnet",
+            "isolir_profile": "isolar",
+            "default_profile": "default",
+            "enabled": true
+        }
+    ],
+    "notes": "Edite esta configuração, através do Painel da Configurações ou edite este arquivo diretamente. Certifique-se de que os perfis 'isolar' e normal estejam presentes no MikroTik."
+}
